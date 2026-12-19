@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaviya J - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="home">
+    <div class="profile_name">
+      KAVIYA J
+      <div class="contact_info">kaviyajrjayaraj@gmail.com</div>
+      <div class="contact_info">Pudukkottai, Tamil Nadu | github.com/kaviya29-tech</div>
+    </div>
+    <div class="topdiv">
+      <a class="topmenu" href="#about-me">About</a>
+      <a class="topmenu" href="#projects">Project details</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+    </div>
+  </nav>
+
+  <section id="about-me">
+    <div class="profile_image">
+      <svg width="140" height="140" viewBox="0 0 140 140">
+        <circle cx="70" cy="48" r="24" fill="#7600bc"></circle>
+        <path d="M24 126c5-28 22-44 46-44s41 16 46 44" fill="#7600bc"></path>
+        <text x="70" y="55" text-anchor="middle" fill="#fff" font-size="18" font-weight="bold">KJ</text>
+      </svg>
+    </div>
+    <div>
+      <h1>Hi, I'm Kaviya J!</h1>
+      <p>
+        B.Tech Information Technology graduate (M.A.M College of Engineering, Trichy,
+        2022–2026, CGPA: 8.22) building a career in full stack web development.
+        Completed internships at RETECH Solutions Pvt. Ltd and Placemantra with
+        hands-on exposure to responsive UI design, backend workflows, and databases.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="all_skills">
+      <div class="skill">
+        <svg viewBox="0 0 48 48">
+          <rect x="6" y="4" width="36" height="40" rx="6" fill="#e44d26"></rect>
+          <text x="24" y="30" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">H5</text>
+        </svg>
+        <h6>HTML</h6>
+        <p>Web Technologies</p>
+      </div>
+      <div class="skill">
+        <svg viewBox="0 0 48 48">
+          <rect x="6" y="4" width="36" height="40" rx="6" fill="#f7df1e"></rect>
+          <text x="24" y="30" text-anchor="middle" fill="#222" font-size="14" font-weight="bold">JS</text>
+        </svg>
+        <h6>JavaScript</h6>
+        <p>Web Technologies</p>
+      </div>
+      <div class="skill">
+        <svg viewBox="0 0 48 48">
+          <rect x="6" y="4" width="36" height="40" rx="6" fill="#264de4"></rect>
+          <text x="24" y="30" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">CSS</text>
+        </svg>
+        <h6>CSS</h6>
+        <p>Responsive UI Design</p>
+      </div>
+      <div class="skill">
+        <svg viewBox="0 0 48 48">
+          <ellipse cx="24" cy="12" rx="15" ry="5" fill="#00758f"></ellipse>
+          <path d="M9 12v24c0 3 7 5 15 5s15-2 15-5V12" fill="none" stroke="#00758f" stroke-width="3"></path>
+          <text x="24" y="29" text-anchor="middle" fill="#00758f" font-size="11" font-weight="bold">SQL</text>
+        </svg>
+        <h6>SQL / MySQL</h6>
+        <p>Basic Database</p>
+      </div>
+      <div class="skill">
+        <svg viewBox="0 0 48 48">
+          <circle cx="24" cy="24" r="19" fill="#24292e"></circle>
+          <text x="24" y="29" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">Git</text>
+        </svg>
+        <h6>GitHub</h6>
+        <p>Tools &amp; Platforms</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Online Grocery Store</h3>
+        <ul>
+          <li>
+            Built a full stack grocery store web app with user registration and
+            login, product listings, categories, shopping cart, order handling,
+            and database connectivity.
+          </li>
+        </ul>
+      </div>
+      <hr />
+      <div class="project-card">
+        <h3>Semantics and Formatting Tags</h3>
+        <ul>
+          <li>
+            Created structured HTML pages practicing semantic elements and text
+            formatting tags (GitHub: Semantics_and_Formating_Tags).
+          </li>
+        </ul>
+      </div>
+      <hr />
+      <div class="project-card">
+        <h3>Responsive HTML Web Tasks</h3>
+        <ul>
+          <li>
+            Implemented foundational page layouts and clean navigation flows in
+            HTML (GitHub: html-project &amp; html-Task).
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="all_recommendations" id="all_recommendations">
+      <div class="recommendation">
+        <span>“</span>Kaviya built responsive product and category pages for the Online Grocery Store project with clean, easy-to-follow navigation.<span>”</span>
+      </div>
+      <div class="recommendation">
+        <span>“</span>During her internship training, Kaviya adapted quickly to full stack workflows covering authentication and database connectivity.<span>”</span>
+      </div>
+      <div class="recommendation">
+        <span>“</span>Kaviya communicates clearly in team tasks and approaches frontend and backend problem-solving methodically.<span>”</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <fieldset>
+      <legend>Leave a Recommendation</legend>
+      <input type="text" placeholder="Name (Optional)" />
+      <textarea id="new_recommendation" rows="5" placeholder="Message"></textarea>
+      <button type="button" onclick="addRecommendation()">Submit</button>
+    </fieldset>
+  </section>
+
+  <a class="iconbutton" href="#home" aria-label="Home">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </a>
+
+  <div class="popup" id="popup">
+    <h3>Thank you for submitting a recommendation!</h3>
+    <button type="button" onclick="showPopup(false)">Ok</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
